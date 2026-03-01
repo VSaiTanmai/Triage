@@ -1,0 +1,27 @@
+# ── Datasets (too large for GitHub — multi-GB files) ──
+triage_agent/datasets/
+
+# ── Large generated feature CSVs ──
+triage_agent/features_*.csv
+
+# ── Large model binaries (>100MB GitHub limit) ──
+triage_agent/models/eif_v1.0.0.pkl
+
+# ── ClickHouse persistent data ──
+triage_agent/config/clickhouse_data/
+
+# ── Drain3 binary state ──
+triage_agent/drain3_state.bin
+
+# ── Python cache ──
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# ── IDE / OS ──
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
