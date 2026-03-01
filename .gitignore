@@ -4,9 +4,6 @@ triage_agent/datasets/
 # ── Large generated feature CSVs ──
 triage_agent/features_*.csv
 
-# ── Large model binaries (>100MB GitHub limit) ──
-triage_agent/models/eif_v1.0.0.pkl
-
 # ── ClickHouse persistent data ──
 triage_agent/config/clickhouse_data/
 
